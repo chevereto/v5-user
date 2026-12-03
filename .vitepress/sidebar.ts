@@ -80,6 +80,11 @@ export const structure: Record<string, Record<string, string>> = {
   integrations: {
     'sharex.md': 'ShareX',
     'pup.md': 'PUP',
+    'upgit.md': 'upgit',
+    'chupo.md': 'chupo',
+    'shutter.md': 'Shutter',
+    'chedis.md': 'Chedis',
+    'telegram-bot.md': 'Telegram Bot',
   },
 }
 

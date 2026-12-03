@@ -71,6 +71,41 @@ features:
 </span>
 <svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
 </a>
+<a class="home-guide" href="/integrations/upgit">
+<span class="home-guide-text">
+<span class="home-guide-title">upgit</span>
+<span class="home-guide-details">Upload files and clipboard images from the command line on Windows, macOS and Linux.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/integrations/chupo">
+<span class="home-guide-text">
+<span class="home-guide-title">chupo</span>
+<span class="home-guide-details">Upload many images at once from the command line and get back the links.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/integrations/shutter">
+<span class="home-guide-text">
+<span class="home-guide-title">Shutter</span>
+<span class="home-guide-details">Take screenshots on Linux and upload them to your website.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/integrations/chedis">
+<span class="home-guide-text">
+<span class="home-guide-title">Chedis</span>
+<span class="home-guide-details">Archive the images posted in your Discord channels to an album.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
+<a class="home-guide" href="/integrations/telegram-bot">
+<span class="home-guide-text">
+<span class="home-guide-title">Telegram Bot</span>
+<span class="home-guide-details">Upload photos and videos by sending them to a Telegram bot.</span>
+</span>
+<svg class="home-guide-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</a>
 </div>
 </section>
 
