@@ -2,7 +2,7 @@
 
 The liked section of a user profile lists the media and albums that the user has liked. It works as a personal collection of favourite content from across the website.
 
-<img class="media-screen" src="../../src/manual/settings/user/content/user-liked.png" width="600" alt="User liked"/>
+<img class="media-screen" src="../src/manual/settings/user/content/user-liked.png" width="600" alt="User liked"/>
 
 ::: tip Availability
 Likes are available only when the website administrator has enabled them. If likes are disabled, the **Liked** section, the heart icons, and the like counts aren't shown.
@@ -22,9 +22,9 @@ The listing has two tabs:
 * **Files**: the media you have liked
 * **Albums**: the albums you have liked
 
-Each item shows a filled heart icon, which you can click to unlike it. The listing can be sorted like other content listings, see [Content](../../features/listings/content.md).
+Each item shows a filled heart icon, which you can click to unlike it. The listing can be sorted like other content listings, see [Content](../features/listings/content.md).
 
-When viewing your own liked content, you can select items and use the **Actions** menu to get their [embed codes](../../features/listings/actions.md). You can't edit, move or delete liked content from here, as it belongs to other users.
+When viewing your own liked content, you can select items and use the **Actions** menu to get their [embed codes](../features/listings/actions.md). You can't edit, move or delete liked content from here, as it belongs to other users.
 
 ## Like content
 
@@ -34,7 +34,7 @@ To like a media item or an album:
 
 * Click the **heart icon** on its thumbnail in any listing
 * Or open the media or album and click the **Like** button (the heart with the like count)
-* Or press `L` while viewing a media item or album, including in the [viewer](../../features/listings/viewer.md)
+* Or press `L` while viewing a media item or album, including in the [viewer](../features/listings/viewer.md)
 
 The content is added to your **Liked** section and its like count increases. The owner of the content may get a [notification](notifications.md).
 

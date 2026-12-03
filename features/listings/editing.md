@@ -1,6 +1,6 @@
 # Editing
 
-Requires [Sign in](../../user/account/login.md).
+Requires [Sign in](../../account/login.md).
 
 You can edit content directly from a listing, without opening each item. Select several items to act on all of them at once, or use the options menu of a single item. What you can do depends on the listing and on your role. See [Actions](actions.md) for every action and its keyboard shortcut.
 

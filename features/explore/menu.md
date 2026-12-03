@@ -3,7 +3,7 @@
 The explore menu allows you to discover and navigate content uploaded to Chevereto.
 
 ::: tip
-The Explore functionality may require [Sign in](../../user/account/login.md) or may be completely disabled by the system administrator.
+The Explore functionality may require [Sign in](../../account/login.md) or may be completely disabled by the system administrator.
 :::
 
 ## Access explore
@@ -31,7 +31,7 @@ Chevereto lists content of general interest under [Discovery](discovery.md).
 | Random    | A random media, see [Random](random.md)     |
 
 * **Popular** is shown only when likes are enabled
-* **Following** requires [Sign in](../../user/account/login.md) and is shown only when followers are enabled
+* **Following** requires [Sign in](../../account/login.md) and is shown only when followers are enabled
 * **Random** is shown only when random mode is enabled
 
 <img class="media-screen" src="../../src/manual/explorer/explorer/exp-all.png" alt="Explore listing" width="400"/>

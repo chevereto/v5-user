@@ -2,7 +2,7 @@
 
 Notifications let you know when other users interact with you or your content. They are located in the top bar, next to the user icon, under the **bell icon**. A badge on the icon shows how many notifications you haven't read yet (up to `+10`).
 
-<img class="media-screen" src="../../src/manual/settings/user/content/notification-ex.png" width="400" alt="Notifications panel"/>
+<img class="media-screen" src="../src/manual/settings/user/content/notification-ex.png" width="400" alt="Notifications panel"/>
 
 ::: tip Availability
 Notifications are available only when the website runs in community mode and has followers or likes enabled. If you don't see the bell icon, these features are disabled on the website.

@@ -2,9 +2,9 @@
 
 The albums section of a user profile lists the user's albums. Albums work like folders: they group media files, can contain sub-albums, and each one has its own privacy setting.
 
-See [Album](../../features/content/album.md) for how albums work, including privacy, sub-albums, sharing, likes, and embed codes.
+See [Album](../features/content/album.md) for how albums work, including privacy, sub-albums, sharing, likes, and embed codes.
 
-<img class="media-screen" src="../../src/manual/settings/user/content/user-album.png" width="600" alt="User albums"/>
+<img class="media-screen" src="../src/manual/settings/user/content/user-album.png" width="600" alt="User albums"/>
 
 ## Access my albums
 
@@ -80,4 +80,4 @@ When viewing your own albums, each album has an **Options** menu (the three-dot 
 
 To act on several albums at once, check the **Select** box on each one (or click **All**), then open the **Actions** menu.
 
-See [Actions](../../features/listings/actions.md) for all the listing actions and keyboard shortcuts.
+See [Actions](../features/listings/actions.md) for all the listing actions and keyboard shortcuts.

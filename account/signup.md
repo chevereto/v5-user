@@ -3,7 +3,7 @@
 Creating an account will allow you to associate content with a user and access other Chevereto features.
 
 <video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/screen/signup.webm" type="video/webm">
+<source src="../src/screen/signup.webm" type="video/webm">
 </video>
 
 * In the top bar, click on **Sign in**
@@ -73,5 +73,5 @@ If the website has social login enabled, buttons like **Sign in with** followed 
 If you can't find the **Sign up** option, the website administrator has disabled account creation.
 :::
 
-<!-- <img class="media-screen" src="../../src/screen/entrar.png" width="400"/> -->
-<!-- <img class="media-screen" src="../../src/screen/login.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/entrar.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/login.png" width="400"/> -->

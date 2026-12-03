@@ -2,7 +2,7 @@
 
 The followers section of a user profile lists the users who follow that user. To see the users that someone follows instead, see [Following](following.md).
 
-<img class="media-screen" src="../../src/manual/settings/user/content/followers.png" alt="Followers listing"/>
+<img class="media-screen" src="../src/manual/settings/user/content/followers.png" alt="Followers listing"/>
 
 ::: tip Availability
 Followers are available only when the website administrator has enabled followers. If followers are disabled, the **Following** and **Followers** counts and the follow button aren't shown. Followers aren't available when the website runs in personal mode.
@@ -20,7 +20,7 @@ You can also click the **Followers** count on any profile to see who follows tha
 
 Each follower is shown as a card with their avatar, name, username and the number of files they have uploaded. Click a card to open that user's [profile](user-profile.md).
 
-The listing can be sorted like other content listings, see [Content](../../features/listings/content.md).
+The listing can be sorted like other content listings, see [Content](../features/listings/content.md).
 
 ## Followers count
 

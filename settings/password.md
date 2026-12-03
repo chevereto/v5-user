@@ -4,7 +4,7 @@
 
 In this section you can change your account password, or add one if your account doesn't have a password yet. Changes are applied when you click **Save changes**.
 
-<img class="media-screen" src="../../src/manual/settings/account/set-pass.png" width="500"/>
+<img class="media-screen" src="../src/manual/settings/account/set-pass.png" width="500"/>
 
 ## Change password
 
@@ -15,7 +15,7 @@ To change your password:
 * Enter it again in **Confirm new password**
 * Click on **Save changes**
 
-<img class="media-screen" src="../../src/manual/settings/account/password.png" width="500"/>
+<img class="media-screen" src="../src/manual/settings/account/password.png" width="500"/>
 
 If you don't remember your current password, click on **Forgot password?** below the current password field to get a reset link sent to your account email. See [Forgot password?](../account/password-forgot.md).
 

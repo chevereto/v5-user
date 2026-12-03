@@ -18,7 +18,7 @@ You can also click the **Following** count on any profile to see who that user f
 
 Each user is shown as a card with their avatar, name, username and the number of files they have uploaded. Click a card to open that user's [profile](user-profile.md).
 
-The listing can be sorted like other content listings, see [Content](../../features/listings/content.md).
+The listing can be sorted like other content listings, see [Content](../features/listings/content.md).
 
 ## Follow a user
 
@@ -49,7 +49,7 @@ The Following feed shows the media uploaded by all the users you follow, most re
 * In the top bar, click on **Explore**
 * Click on **Following**
 
-Or go to `/following`. The feed can be sorted like other content listings, except by oldest. Content follows the usual privacy rules, so private content from the users you follow isn't shown. See [Discovery](../../features/explore/discovery.md).
+Or go to `/following`. The feed can be sorted like other content listings, except by oldest. Content follows the usual privacy rules, so private content from the users you follow isn't shown. See [Discovery](../features/explore/discovery.md).
 
 When you aren't following anyone, or the users you follow haven't uploaded content, the feed is empty.
 

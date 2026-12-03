@@ -18,7 +18,7 @@ You can add files to the upload queue in any of these ways:
 Below the heading you'll see the accepted file formats and the maximum file size, for example **AVIF JPG PNG BMP GIF WEBP MOV MP4 WEBM MAX 8 GB**. Both depend on the website configuration. See [Formats](formats.md).
 
 ::: tip
-If a warning icon shows next to the maximum file size, registered users can upload larger files. Hover the icon to see the limit after you [Sign up](../../user/account/signup.md).
+If a warning icon shows next to the maximum file size, registered users can upload larger files. Hover the icon to see the limit after you [Sign up](../../account/signup.md).
 :::
 
 To upload to a specific album, open an album you own and pick **Upload to album** from its menu.
@@ -27,8 +27,8 @@ To upload to a specific album, open an album you own and pick **Upload to album*
 
 Once files are in the queue you can set options that apply to the whole upload:
 
-* **Tags**: Multiple tags may be separated by commas (requires [Sign in](../../user/account/login.md))
-* **Album**: Pick one of your albums, or choose **Create or move to album after upload** (requires [Sign in](../../user/account/login.md))
+* **Tags**: Multiple tags may be separated by commas (requires [Sign in](../../account/login.md))
+* **Album**: Pick one of your albums, or choose **Create or move to album after upload** (requires [Sign in](../../account/login.md))
 * **Category**: Shown only if the website has categories
 * **Auto delete**: Deletes the content after the selected time. Shown only if the website allows it
 * **Flag not safe**: Mark this if the upload is not family safe. Shown only if the website allows it
@@ -48,8 +48,8 @@ Before uploading you can customize any file by clicking (or touching) its previe
 For **each file** you can set:
 
 * **Title**
-* **Tags** (requires [Sign in](../../user/account/login.md))
-* **Album** (requires [Sign in](../../user/account/login.md) and at least one album)
+* **Tags** (requires [Sign in](../../account/login.md))
+* **Album** (requires [Sign in](../../account/login.md) and at least one album)
 * **Category**
 * **Resize image**: Set a new width and height (animated GIF images won't be resized)
 * **Auto delete**
@@ -71,7 +71,7 @@ To put the uploaded content in a new album:
 * Click **create new album**
 * Fill in the album form and submit it
 
-Guests can create albums only if the website allows it. Guests who create an album must [Sign up](../../user/account/signup.md) or [Sign in](../../user/account/login.md) to edit it later.
+Guests can create albums only if the website allows it. Guests who create an album must [Sign up](../../account/signup.md) or [Sign in](../../account/login.md) to edit it later.
 
 ### Move to existing album
 

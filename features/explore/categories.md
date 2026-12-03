@@ -55,7 +55,7 @@ See [Upload local](../upload/local.md) for details on the upload flow.
 
 ### Via the edit form
 
-Requires [Sign in](../../user/account/login.md). Click the **Edit** button on any media page to open the edit form, which includes a **Category** field.
+Requires [Sign in](../../account/login.md). Click the **Edit** button on any media page to open the edit form, which includes a **Category** field.
 
 See [File](../content/file.md#editing) for details on the edit form.
 

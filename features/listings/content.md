@@ -8,11 +8,11 @@ Content listings show the content of a user, an album or a category. Unlike [Dis
 
 | Listing                                           | Path                    | Shows                                |
 | ------------------------------------------------- | ----------------------- | ------------------------------------ |
-| [User files](../../user/profile/user-profile.md)  | `/{username}`           | Files uploaded by the user           |
-| [User albums](../../user/profile/albums.md)       | `/{username}/albums`    | Top-level albums created by the user |
-| [User liked](../../user/profile/liked.md)         | `/{username}/liked`     | Files and albums liked by the user   |
-| [User following](../../user/profile/following.md) | `/{username}/following` | Users followed by the user           |
-| [User followers](../../user/profile/followers.md) | `/{username}/followers` | Users following the user             |
+| [User files](../../profile/user-profile.md)  | `/{username}`           | Files uploaded by the user           |
+| [User albums](../../profile/albums.md)       | `/{username}/albums`    | Top-level albums created by the user |
+| [User liked](../../profile/liked.md)         | `/{username}/liked`     | Files and albums liked by the user   |
+| [User following](../../profile/following.md) | `/{username}/following` | Users followed by the user           |
+| [User followers](../../profile/followers.md) | `/{username}/followers` | Users following the user             |
 | [Album](../content/album.md)                      | `/album/{id}`           | Files in the album                   |
 | [Sub albums](../content/album.md#sub-albums)      | `/album/{id}/sub`       | Albums nested in the album           |
 | [Category](../explore/categories.md)              | `/category/{url-key}`   | Files in the category                |
@@ -66,9 +66,9 @@ User files, user albums and album listings show the most used [tags](../explore/
 ## What gets listed
 
 * Albums and their files follow the album [privacy](../content/album.md#privacy): private albums are listed only to their owner and to content managers
-* Listings of a [private profile](../../user/profile/user-profile.md#private-profile) are available only to its owner and to content managers
+* Listings of a [private profile](../../profile/user-profile.md#private-profile) are available only to its owner and to content managers
 * Category listings don't include content from banned users
-* Not safe content from others is listed only if enabled in your [Content settings](../../user/settings/account.md#content-settings)
+* Not safe content from others is listed only if enabled in your [Content settings](../../settings/account.md#content-settings)
 
 ## Actions
 

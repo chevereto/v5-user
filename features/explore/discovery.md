@@ -3,7 +3,7 @@
 The discovery listings allow you to browse the public content of the website using general interest criteria (recent, trending, popular) or by content type (images, videos, albums, users, etc.).
 
 ::: tip
-Discovery listings are part of [Explore](menu.md), which may require [Sign in](../../user/account/login.md) or may be completely disabled by the system administrator.
+Discovery listings are part of [Explore](menu.md), which may require [Sign in](../../account/login.md) or may be completely disabled by the system administrator.
 :::
 
 ## Discovery listings
@@ -46,7 +46,7 @@ Sorts content by likes, most liked first. Content without likes isn't listed.
 
 ### Following
 
-Requires [Sign in](../../user/account/login.md).
+Requires [Sign in](../../account/login.md).
 
 Lists media uploaded by the users you follow.
 
@@ -89,7 +89,7 @@ Discovery and content listings show only public content:
 
 * Content in private, password protected or otherwise restricted albums isn't listed
 * Content from banned users isn't listed
-* Not safe content from others is listed only if enabled in your [Content settings](../../user/settings/account.md#content-settings)
+* Not safe content from others is listed only if enabled in your [Content settings](../../settings/account.md#content-settings)
 * Albums are listed only when they reach the minimum number of files set by the system administrator (one by default)
 * Tags are listed only when assigned to at least one file
-* Users are listed only when they have uploads, an avatar or a background image, and their profile isn't [private](../../user/settings/profile.md#privacy)
+* Users are listed only when they have uploads, an avatar or a background image, and their profile isn't [private](../../settings/profile.md#privacy)

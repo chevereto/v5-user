@@ -114,7 +114,7 @@ Content managers can add call to action buttons to an album, such as a **Buy now
 
 ## Creating an album
 
-Requires [Sign in](../../user/account/login.md).
+Requires [Sign in](../../account/login.md).
 
 * In your profile, click **Create album** or press `A`
 * Fill in the **Name** (up to 100 characters), an optional **Description**, and the **Privacy**
@@ -131,7 +131,7 @@ Guests can do this too if the website allows guest albums, but they can't edit t
 
 ## Editing an album
 
-Requires [Sign in](../../user/account/login.md). Available to the owner and to content managers.
+Requires [Sign in](../../account/login.md). Available to the owner and to content managers.
 
 * Open the album and press `E`, or use **Options** > **Edit**
 * Change the **Name**, **Description** or **Privacy**. With **Private (password protected)** you can set or change the password
@@ -141,7 +141,7 @@ Switching to any other privacy removes the password.
 
 ## Creating a sub album
 
-Requires [Sign in](../../user/account/login.md). Available to the owner and to content managers.
+Requires [Sign in](../../account/login.md). Available to the owner and to content managers.
 
 * Open the parent album and press `J`, or use **Options** > **Sub album**
 * Fill in the **Name**, an optional **Description**, and the **Privacy**
@@ -149,7 +149,7 @@ Requires [Sign in](../../user/account/login.md). Available to the owner and to c
 
 ## Uploading to an album
 
-Requires [Sign in](../../user/account/login.md). Available to the owner.
+Requires [Sign in](../../account/login.md). Available to the owner.
 
 * Open the album and press `P`, or use **Options** > **Upload to album**
 
@@ -165,7 +165,7 @@ Moving an album into another album makes it a sub album.
 
 ## Deleting an album
 
-Requires [Sign in](../../user/account/login.md). Available to content managers, and to the owner if the website allows users to delete their content.
+Requires [Sign in](../../account/login.md). Available to content managers, and to the owner if the website allows users to delete their content.
 
 * Open the album and press `Del`, or use **Options** > **Delete**, and confirm
 

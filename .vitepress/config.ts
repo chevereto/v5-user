@@ -1,6 +1,11 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { nav, sidebar } from './sidebar'
 import { OG_HEIGHT, OG_WIDTH, ogImagePath, writeOgImages, type OgPage } from './og'
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 const SITE_URL = 'https://v5-user.chevereto.com'
 const SITE_TITLE = 'Chevereto V5 User'
@@ -10,7 +15,17 @@ const SITE_DESCRIPTION = 'Chevereto V5 User Manual'
 const ogPages = new Map<string, OgPage>()
 
 // Pages that were renamed: `'/old/path': '/new/path'`.
-const legacyRedirects: Record<string, string> = {}
+const legacyRedirects: Record<string, string> = {
+  // `user/{account,profile,settings}/` moved to the root.
+  ...Object.fromEntries(
+    ['account', 'profile', 'settings'].flatMap((folder) =>
+      fs
+        .readdirSync(path.join(root, folder))
+        .filter((file) => file.endsWith('.md'))
+        .map((file) => [`/user/${folder}/${file.slice(0, -3)}`, `/${folder}/${file.slice(0, -3)}`]),
+    ),
+  ),
+}
 
 export default defineConfig({
   title: SITE_TITLE,

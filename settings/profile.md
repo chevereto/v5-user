@@ -11,7 +11,7 @@ The avatar is your user image. It is displayed next to your name across the webs
 * Click **Upload avatar** to choose an image from your device
 * Click **Delete** to remove the current avatar and go back to the default user icon
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/avatar.png" width="500"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/avatar.png" width="500"/>
 
 ::: tip Avatar image
 Any image format enabled on the website is allowed (videos are not). The maximum file size is set by the website administrator. Images larger than 500x500 pixels are resized automatically to fit that size, so a square image works best.
@@ -28,7 +28,7 @@ Check **Make my profile and identity totally private** to act like an anonymous 
 
 Content privacy (public, private, password protected, etc.) isn't affected by this setting, it only hides your identity.
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/privacy.png" width="400"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/privacy.png" width="400"/>
 
 ::: warning Staff access
 Website administrators and managers can still see your profile and identify your content.
@@ -41,19 +41,19 @@ Your name, ideally your real name. This is different from your [username](accoun
 * It is required
 * It can have up to 60 characters
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/name.png" width="600"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/name.png" width="600"/>
 
 ## Website
 
 Your personal website or any other URL you want to share in your profile. It must be a valid web address including the protocol, for example `https://example.com`.
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/web.png" width="600"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/web.png" width="600"/>
 
 ## Bio
 
 A short self-description, what you want to tell others about yourself. It can have up to 255 characters.
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/bio.png" width="600"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/bio.png" width="600"/>
 
 ::: tip Spam protection
 When the website uses spam protection, your name, website and bio are checked when you save your profile. Changes detected as spam won't be saved.

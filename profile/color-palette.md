@@ -3,7 +3,7 @@
 The color palette sets the colors used across the website. You can change it from any page, and your choice is saved to your account, so it follows you to any device where you sign in.
 
 <video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/manual/settings/account/paletas.webm" type="video/webm">
+<source src="../src/manual/settings/account/paletas.webm" type="video/webm">
 </video>
 
 ::: tip Availability

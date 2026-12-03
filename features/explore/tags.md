@@ -74,7 +74,7 @@ See [File](../content/file.md) for details on the file page.
 
 Profiles and albums show the tags used in their content above the listing, so you can narrow it down without leaving the page.
 
-* **User profile** — the user's most used tags (up to 20) are shown in the **Files** and **Albums** sections. See [User profile](../../user/profile/user-profile.md#tags-filter).
+* **User profile** — the user's most used tags (up to 20) are shown in the **Files** and **Albums** sections. See [User profile](../../profile/user-profile.md#tags-filter).
 * **Album** — the tags used by the album's media are shown above its listing.
 
 Click a tag to filter the listing by it. Each tag chip also has:
@@ -86,7 +86,7 @@ Filters are kept in the URL as the `tag` parameter, for example `?tag=sunset,bea
 
 ## Adding tags to media
 
-Requires [Sign in](../../user/account/login.md). Tags can be assigned at upload time or by editing the media afterward. In both places the **Tags** field takes a comma-separated list, and it suggests existing tags as you type.
+Requires [Sign in](../../account/login.md). Tags can be assigned at upload time or by editing the media afterward. In both places the **Tags** field takes a comma-separated list, and it suggests existing tags as you type.
 
 ### At upload time
 

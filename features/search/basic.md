@@ -3,7 +3,7 @@
 Search finds files, albums, and users on the website by keyword.
 
 ::: tip
-Search may require [Sign in](../../user/account/login.md) or may be completely disabled by the system administrator.
+Search may require [Sign in](../../account/login.md) or may be completely disabled by the system administrator.
 :::
 
 ## Search the website

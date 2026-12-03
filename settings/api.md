@@ -8,7 +8,7 @@ In this section you can get the API key for your account. Use it with the [API V
 This section is only shown when the website administrator has enabled the user API. If it's disabled, the **API** entry is not listed in settings and `/settings/api` isn't available.
 :::
 
-<img class="media-screen" src="../../src/manual/settings/account/set-api.png" width="500"/>
+<img class="media-screen" src="../src/manual/settings/account/set-api.png" width="500"/>
 
 ## API key
 

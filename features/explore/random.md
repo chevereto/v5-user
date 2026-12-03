@@ -3,7 +3,7 @@
 Random mode opens a random media from the public content of the website.
 
 ::: tip
-Random mode may require [Sign in](../../user/account/login.md) or may be completely disabled by the system administrator.
+Random mode may require [Sign in](../../account/login.md) or may be completely disabled by the system administrator.
 :::
 
 ## Open a random media

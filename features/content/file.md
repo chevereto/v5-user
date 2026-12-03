@@ -81,7 +81,7 @@ When the media is in an [album](album.md), thumbnails of the nearby media in tha
 
 ## Editing
 
-Requires [Sign in](../../user/account/login.md). Available to the owner and to content managers.
+Requires [Sign in](../../account/login.md). Available to the owner and to content managers.
 
 * Press `E`, or use **Options** > **Edit**
 * Change any of these fields:
@@ -97,7 +97,7 @@ Requires [Sign in](../../user/account/login.md). Available to the owner and to c
 
 ## Album cover
 
-Requires [Sign in](../../user/account/login.md). Available to the owner and to content managers, when the media is in an album.
+Requires [Sign in](../../account/login.md). Available to the owner and to content managers, when the media is in an album.
 
 * Press `H`, or use **Options** > **Set as cover**
 
@@ -123,7 +123,7 @@ This downloads the original file. **Download** shows only if the website has dow
 
 ## Deleting
 
-Requires [Sign in](../../user/account/login.md). Available to content managers, and to the owner if the website allows users to delete their content.
+Requires [Sign in](../../account/login.md). Available to content managers, and to the owner if the website allows users to delete their content.
 
 * Press `Del`, or use **Options** > **Delete**, and confirm
 

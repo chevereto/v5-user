@@ -3,7 +3,7 @@
 The user profile is the public page of a user. It shows the user's identity (avatar, name, bio and links) together with the content they have shared: files, albums, likes and social connections.
 
 <video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/manual/settings/user/content/social.webm" type="video/webm">
+<source src="../src/manual/settings/user/content/social.webm" type="video/webm">
 </video>
 
 ## Access my profile
@@ -11,7 +11,7 @@ The user profile is the public page of a user. It shows the user's identity (ava
 * In the top bar, click on the **User Icon** (requires [Sign in](../account/login.md))
 * Click on **My Profile**
 
-<img class="media-screen" src="../../src/manual/settings/user/content/user-content.png" width="400"/>
+<img class="media-screen" src="../src/manual/settings/user/content/user-content.png" width="400"/>
 
 Or navigate directly to `/{username}`.
 
@@ -43,11 +43,11 @@ The profile content is organized in sections, available as tabs:
 **Liked**, **Following** and **Followers** are available only when the system has likes and followers enabled.
 :::
 
-Files and albums can be sorted using the listing tabs, see [Content Listings](../../features/listings/content.md).
+Files and albums can be sorted using the listing tabs, see [Content Listings](../features/listings/content.md).
 
 ## Tags filter
 
-Below the profile header, the user's most used [tags](../../features/explore/tags.md) are shown (up to 20). Click on a tag to filter the user's files or albums by it.
+Below the profile header, the user's most used [tags](../features/explore/tags.md) are shown (up to 20). Click on a tag to filter the user's files or albums by it.
 
 ## Profile background
 
@@ -58,18 +58,18 @@ To set the profile background:
 * Click on the **Upload profile background** button (requires [Sign in](../account/login.md))
 * Select an image from your device
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/background.png" width="600"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/background.png" width="600"/>
 
 If a background already exists, click on the **Change background** button (camera icon) to:
 
 * **Upload new image** to replace the current background
 * **Delete background** to remove it, this can't be undone
 
-<img class="media-screen" src="../../src/manual/settings/user/profile/back-change.png" width="600"/>
+<img class="media-screen" src="../src/manual/settings/user/profile/back-change.png" width="600"/>
 
 ## Create album
 
-From your profile, click on **Create album** (requires [Sign in](../account/login.md)) or press `A`. See [Create album](../../features/listings/actions.md#create-album-a).
+From your profile, click on **Create album** (requires [Sign in](../account/login.md)) or press `A`. See [Create album](../features/listings/actions.md#create-album-a).
 
 ## User search
 
@@ -78,7 +78,7 @@ Use the profile search to find content from that particular user. Results are sp
 * Media is matched by its title, name, description and original filename
 * Albums are matched by their name and description
 
-<img class="media-screen" src="../../src/manual/settings/user/content/search.png" width="400"/>
+<img class="media-screen" src="../src/manual/settings/user/content/search.png" width="400"/>
 
 ## Follow user
 

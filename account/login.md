@@ -63,5 +63,5 @@ To sign out, open the user menu in the top bar and click on **Sign out**. This e
 After repeated failed attempts, the website may show a **CAPTCHA** challenge with the form. If there are too many failed attempts from your IP address in a day (counting sign in, account creation, password reset and two-factor attempts), the website will deny your requests for up to a day.
 :::
 
-<!-- <img class="media-screen" src="../../src/screen/entrar.png" width="400"/> -->
-<!-- <img class="media-screen" src="../../src/screen/login.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/entrar.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/login.png" width="400"/> -->

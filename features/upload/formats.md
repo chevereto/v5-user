@@ -36,5 +36,5 @@ If you upload a format the website doesn't accept, the upload fails with a disab
 
 The upload box shows the maximum file size next to the format list, for example **MAX 8 GB**. Larger files are rejected with a **File too big** error.
 
-* Guests may have a lower limit than registered users. If a warning icon shows next to the maximum size, hover it to see the limit you get after you [Sign up](../../user/account/signup.md).
+* Guests may have a lower limit than registered users. If a warning icon shows next to the maximum size, hover it to see the limit you get after you [Sign up](../../account/signup.md).
 * The website may set a maximum width and height for images. Larger images are downsized automatically to fit, keeping their proportions.

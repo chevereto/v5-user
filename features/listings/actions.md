@@ -1,6 +1,6 @@
 # Actions
 
-Requires [Sign in](../../user/account/login.md).
+Requires [Sign in](../../account/login.md).
 
 Actions let you manage content from a listing or from the page of a media or album. Most of them have a keyboard shortcut.
 

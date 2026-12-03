@@ -60,6 +60,6 @@ If the website has CAPTCHA enabled, you may need to complete a CAPTCHA challenge
 If you use [two-factor authentication](../settings/security.md#two-factor-authentication), you still need your authenticator app to sign in after resetting your password. If you lost your authentication device, contact the website administrator.
 :::
 
-<!-- <img class="media-screen" src="../../src/screen/forgot.png" width="400"/> -->
-<!-- <img class="media-screen" src="../../src/screen/login.png" width="400"/> -->
-<!-- <img class="media-screen" src="../../src/screen/entrar.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/forgot.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/login.png" width="400"/> -->
+<!-- <img class="media-screen" src="../src/screen/entrar.png" width="400"/> -->
