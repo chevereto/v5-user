@@ -78,6 +78,7 @@ export const structure: Record<string, Record<string, string>> = {
   },
 
   integrations: {
+    'README.md': 'Overview',
     'sharex.md': 'ShareX',
     'pup.md': 'PUP',
     'upgit.md': 'upgit',
