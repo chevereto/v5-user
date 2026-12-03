@@ -47,6 +47,6 @@ See [Upload local](../upload/local.md) for details on the upload flow and advanc
 
 ### Via the edit form
 
-Requires [Login](../../user/account/login.md). Click the **Edit** button on any media page to open the edit form, which includes a **Tags** field for entering or updating comma-separated tags.
+Requires [Sign in](../../user/account/login.md). Click the **Edit** button on any media page to open the edit form, which includes a **Tags** field for entering or updating comma-separated tags.
 
 See [Media](../content/media.md) for details on the edit form.

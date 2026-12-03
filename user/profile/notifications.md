@@ -6,7 +6,7 @@ Notifications are located in the top bar, next to the user icon. The icon displa
 
 ## Accessing notifications
 
-* Click the **bell icon** in the top bar to open the notifications panel (requires [Login](../account/login.md))
+* Click the **bell icon** in the top bar to open the notifications panel (requires [Sign in](../account/login.md))
 
 ## Notification types
 

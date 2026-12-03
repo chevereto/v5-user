@@ -4,7 +4,7 @@ This section displays a list of users who follow you (or the viewed user). Each 
 
 ## Accessing Followers
 
-* In the top bar, click on the **User Icon** (requires [Login](../account/login.md))
+* In the top bar, click on the **User Icon** (requires [Sign in](../account/login.md))
 * Click on **My Profile**
 * Click the **Followers** tab on your profile
 

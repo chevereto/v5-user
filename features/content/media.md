@@ -17,13 +17,13 @@ Below the media you will find:
 
 The buttons on the right side below the media are:
 
-| Button   | Description                                                        |
-| -------- | ------------------------------------------------------------------ |
-| Edit     | Open the edit form (requires [Login](../../user/account/login.md)) |
-| Delete   | Delete the media (requires [Login](../../user/account/login.md))   |
-| Download | Download the original file                                         |
-| Share    | Open the share dialog                                              |
-| Like     | Like or unlike the media                                           |
+| Button   | Description                                                          |
+| -------- | -------------------------------------------------------------------- |
+| Edit     | Open the edit form (requires [Sign in](../../user/account/login.md)) |
+| Delete   | Delete the media (requires [Sign in](../../user/account/login.md))   |
+| Download | Download the original file                                           |
+| Share    | Open the share dialog                                                |
+| Like     | Like or unlike the media                                             |
 
 ## Tabs
 
@@ -50,7 +50,7 @@ Shows technical metadata about the file.
 
 ## Editing
 
-Requires [Login](../../user/account/login.md). Click the **Edit** button to open the edit form:
+Requires [Sign in](../../user/account/login.md). Click the **Edit** button to open the edit form:
 
 * **Title** — optional display name
 * **Tags** — optional comma-separated tags; each tag links to its [tag page](../explore/tags.md) on the media page

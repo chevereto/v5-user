@@ -3,7 +3,7 @@
 The explore menu allows you to discover and navigate content uploaded to Chevereto.
 
 ::: tip
-The Explore functionality may require [Login](../../user/account/login.md) or may be completely disabled by the system administrator.
+The Explore functionality may require [Sign in](../../user/account/login.md) or may be completely disabled by the system administrator.
 :::
 
 ## Access explore

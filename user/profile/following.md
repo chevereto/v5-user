@@ -4,7 +4,7 @@ This section displays content uploaded by the users that you follow, giving you 
 
 ## Accessing Following
 
-* In the top bar, click on the **User Icon** (requires [Login](../account/login.md))
+* In the top bar, click on the **User Icon** (requires [Sign in](../account/login.md))
 * Click on **My Profile**
 * Click the **Following** tab on your profile
 

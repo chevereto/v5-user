@@ -9,7 +9,7 @@
 * You can also click **browse from your computer** to select files
 * Supported formats: **AVIF JPG PNG BMP GIF WEBP MOV MP4 WEBM** (max 8 GB per file)
 * Optionally you can configure:
-* Album (requires [Login](../../user/account/login.md))
+* Album (requires [Sign in](../../user/account/login.md))
 * Category
 * Expiration time
 * NSFW flag (unsafe content)
@@ -40,7 +40,7 @@ Once the upload is complete you can create a new album and access the embed code
 
 ### Create new album
 
-* Click on the **Create new album** link (requires [Login](../../user/account/login.md))
+* Click on the **Create new album** link (requires [Sign in](../../user/account/login.md))
 * Complete and **submit the form**
 
 ### Embed codes

@@ -8,14 +8,14 @@ See [Album](../../features/content/album.md) for full details on how albums work
 
 ## Access my albums
 
-* In the top bar, click on the **User Icon** (requires [Login](../account/login.md))
+* In the top bar, click on the **User Icon** (requires [Sign in](../account/login.md))
 * Click on **Albums**
 
 ## Create new album
 
 From any **user section**:
 
-* Click on **Create new album** (requires [Login](../account/login.md))
+* Click on **Create new album** (requires [Sign in](../account/login.md))
 * Complete and submit the **form**
 * When finished, you will be **redirected** to the newly created album
 

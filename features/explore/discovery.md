@@ -18,9 +18,9 @@ Sorts content by likes, most liked first.
 
 ### Following
 
-Requires [Login](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md).
 
-Displays content uploaded by users followed by the logged-in user.
+Displays content uploaded by users followed by the signed-in user.
 
 ## Content listings
 

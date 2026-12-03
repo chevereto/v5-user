@@ -70,7 +70,7 @@ Media items inside an album support embed codes that can be copied and used to e
 
 ## Creating an album
 
-Requires [Login](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md).
 
 * From any user section, click **Create new album** or use the `A` shortcut in the actions menu
 * Fill in the **Name** (required), optional **Description**, and choose a **Privacy** setting
@@ -83,7 +83,7 @@ You can also create an album after uploading media:
 
 ## Editing an album
 
-Requires [Login](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md).
 
 * Open the album, then click the **Edit** button above the title or use the `E` shortcut in the actions menu
 * The edit form allows changing the **Name**, **Description**, and **Privacy** setting (including adding or removing a password)
@@ -91,7 +91,7 @@ Requires [Login](../../user/account/login.md).
 
 ## Creating a sub-album
 
-Requires [Login](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md).
 
 * Open the parent album and click the **Sub-album** button above the title, or use the `J` shortcut
 * Fill in the **Name**, optional **Description**, and **Privacy** settings
@@ -99,7 +99,7 @@ Requires [Login](../../user/account/login.md).
 
 ## Deleting an album
 
-Requires [Login](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md).
 
 * Go to your albums, select one or more albums, and use the `Del` shortcut
 * Confirm the deletion when prompted
@@ -119,7 +119,7 @@ Media files and sub-albums can be moved into an album using the **Move to album*
 
 ## Actions reference
 
-The following keyboard shortcuts are available in album listings (requires [Login](../../user/account/login.md)):
+The following keyboard shortcuts are available in album listings (requires [Sign in](../../user/account/login.md)):
 
 | Action | Key |
 | --- | --- |

@@ -26,9 +26,9 @@ export const structure: Record<string, Record<string, string>> = {
     'settings/': 'Settings',
   },
   'user/account': {
-    'signup.md': 'Signup',
-    'login.md': 'Login',
-    'password-forgot.md': 'Password forgot',
+    'signup.md': 'Create account',
+    'login.md': 'Sign in',
+    'password-forgot.md': 'Forgot password?',
   },
   'user/profile': {
     'user-profile.md': 'User Profile',

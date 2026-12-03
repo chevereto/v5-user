@@ -1,6 +1,6 @@
 # Actions
 
-Requires [Login](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md).
 
 ## Activating the actions menu
 

@@ -8,7 +8,7 @@ In this section you can adjust the general account settings.
 
 To access account settings from **anywhere**:
 
-* In the top bar, click on the **User Icon** (requires [Login](../account/login.md))
+* In the top bar, click on the **User Icon** (requires [Sign in](../account/login.md))
 * Click on **Settings**
 
 <img class="media-screen" src="../../src/manual/settings/account/settings.png" width="400"/>

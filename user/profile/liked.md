@@ -6,7 +6,7 @@ This section displays all media and albums that you have marked as liked. It act
 
 ## Accessing Liked
 
-* In the top bar, click on the **User Icon** (requires [Login](../account/login.md))
+* In the top bar, click on the **User Icon** (requires [Sign in](../account/login.md))
 * Click on **Liked**
 
 Or navigate directly to `/{username}/liked`.

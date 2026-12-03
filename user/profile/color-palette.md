@@ -6,6 +6,6 @@ The system color palette is configurable and can be changed from anywhere.
 <source src="../../src/manual/settings/account/paletas.webm" type="video/webm">
 </video>
 
-* In the top bar, click the **User icon** (requires [Login](../account/login.md))
+* In the top bar, click the **User icon** (requires [Sign in](../account/login.md))
 * Locate the desired palette in the **Palettes** section
 * Click to **confirm the change** to the desired palette
