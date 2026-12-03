@@ -2,92 +2,101 @@
 
 Requires [Sign in](../../user/account/login.md).
 
-## Activating the actions menu
+Actions let you manage content from a listing or from the page of a media or album. Most of them have a keyboard shortcut.
 
-To activate the actions menu, select content in the listing. When you do this, the actions menu will appear at the **top** of the listing.
+## Actions menu
+
+The **Actions** menu is at the top right of a listing, next to **All**. It's enabled once you select items, and shows how many items are selected. See [Editing](editing.md) for how to select items.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/action-edit-album.png" width="800"/>
 
-The actions menu is contextual, appearing depending on the listing content and who is requesting that listing. User and administrator options will be activated as appropriate.
+The menu only shows the actions that apply to the listing, to the selected items and to your role.
 
-## Common Actions
+## Options menu
 
-In all listings you can select (or not) all items in them. Administrators can delete content in listings.
+The page of a media or album has an **Options** menu (**⋮**) next to the **Like** button. It holds the actions for that media or album, such as **Edit**, **Share** and **Delete**, each with its shortcut key. The shortcuts work without opening the menu.
 
-| Action          | Key   |
-| --------------- | ----- |
-| Select all      | `.`   |
-| Clear selection | `Z`   |
-| Delete          | `Del` |
+## Listing shortcuts
 
-## General listings actions
+These shortcuts act on the items selected in a listing.
 
-General listings are those of **Explore** and **search results**. In this context, only the following actions will exist.
+| Action          | Key                 |
+| --------------- | ------------------- |
+| Select all      | `.`                 |
+| Clear selection | `Z`                 |
+| Create album    | `A`                 |
+| Move to album   | `M`                 |
+| Delete          | `Del` / `Backspace` |
 
-### Media
+* **Create album** and **Move to album** are available in profiles and albums
+* **Delete** is available to content managers, and to users if the website allows them to delete their content
 
-| Action          | Key |
-| --------------- | --- |
-| Get embed codes | `K` |
-| Flag as safe    | `V` |
-| Flag as unsafe  | `F` |
-| Assign category | `C` |
-
-## User listings
-
-In user listings Chevereto allows the following options for content owners and administrators.
-
-### Common shortcuts
-
-| Action          | Key   |
-| --------------- | ----- |
-| Edit            | `E`   |
-| Share           | `S`   |
-| Move to album   | `M`   |
-| Delete          | `Del` |
-| Select all      | `.`   |
-| Clear selection | `Z`   |
-
-### Media shortcuts
+### Media listings
 
 | Action          | Key |
 | --------------- | --- |
 | Get embed codes | `K` |
+| Assign category | `C` |
 | Flag as safe    | `V` |
 | Flag as unsafe  | `F` |
-| Assign category | `C` |
-| Like            | `L` |
-| Share           | `S` |
+| Approve         | `O` |
 
-### Album shortcuts
+* **Assign category** is available when the website has categories
+* **Flag as safe** shows when the selection includes unsafe media, and **Flag as unsafe** when it includes safe media
+* Flagging can be locked for users by the website administrator. Content managers can always flag
+* **Approve** is available to content managers in the moderation queue
 
-| Action           | Key |
-| ---------------- | --- |
-| Create album     | `A` |
-| Upload to album  | `P` |
-| Create sub-album | `J` |
+### Explore, search and other listings
+
+In **Explore**, the home page listing, **Following**, **search results**, **categories** and **tags**, only content managers can select items. They can use **Select all**, **Clear selection**, **Delete** and the [media listing](#media-listings) actions.
+
+## Content page shortcuts
+
+These shortcuts act on the page you are viewing.
+
+| Action          | Key   | Available on                                                                   |
+| --------------- | ----- | ------------------------------------------------------------------------------ |
+| Edit            | `E`   | Media and album pages, for owners and content managers                         |
+| Like            | `L`   | Media and album pages, if likes are enabled                                    |
+| Share           | `S`   | Media and album pages, if sharing is enabled                                   |
+| Set as cover    | `H`   | Media pages, for media in an album, for owners and content managers            |
+| Sub album       | `J`   | Album pages, for owners and content managers                                   |
+| Upload to album | `P`   | Album pages, for owners                                                        |
+| Delete          | `Del` | Media and album pages, for owners and content managers, if deleting is allowed |
+
+On a category page, administrators can use `E` to edit the category and `Del` to delete it. On a tag page, content managers can do the same for the tag.
+
+The [Viewer](viewer.md) has its own shortcuts.
+
+Shortcuts don't work while you are typing in a field, or when combined with `Ctrl`, `⌘` or `Alt`.
+
+## Select all (.)
+
+* Click **All** or press `.` to select all the items loaded in the listing
+
+<img class="media-screen" src="../../src/manual/settings/user/actions/sel-album.png" width="800"/>
+
+* To clear the selection, click **Clear** or press `Z`
 
 ## Create album (A)
 
-* Use the `A` command from your user profile to create new albums.
+* In your profile, click **Create album** or press `A` to create an empty album.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/create-album.png" width="400"/>
 
-You can also create a new album with the button found under the profile search.
+* To create an album with existing content, select the items and press `A`, or use **Actions** > **Create album**. The selected items are moved into the new album.
 
-<img class="media-screen" src="../../src/manual/settings/user/actions/bt-create.png" width="400"/>
+<img class="media-screen" src="../../src/manual/settings/user/actions/bt-move.png" width="400"/>
 
 ## Edit album (E)
 
-* In your albums, click the album to edit and use the `E` command.
+* Open the album and press `E`, or use **Options** > **Edit**.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/edit.png" width="500"/>
 
-Or click the **Edit** button found to the left of the album.
+You can change the name, description and privacy of the album.
 
-<img class="media-screen" src="../../src/manual/settings/user/actions/bt-edit.png" width="400"/>
-
-## Album Privacy
+## Album privacy
 
 Select the privacy type for your album:
 
@@ -99,70 +108,55 @@ Select the privacy type for your album:
 <img class="media-screen" src="../../src/manual/settings/user/actions/privacy.png" width="500"/>
 
 :::tip Private media
-Media will be private if it is within a private album or sub-album. Media on its own cannot be private.
+Media is private when it is in a private album or sub album. Media on its own can't be private.
 :::
 
-See [Album](../content/album.md) for full details on album privacy, sub-albums, sharing, likes, and embed codes.
+See [Album](../content/album.md) for full details on album privacy, sub albums, sharing, likes and embed codes.
 
 ## Delete album (Del)
 
-* Go to your albums and select one or more albums to delete.
-* Use the `Del` command to delete and confirm.
+* In your albums, select one or more albums.
+* Press `Del` (or `Backspace`), or use **Actions** > **Delete**, and confirm.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/delete-album.png" width="500"/>
 
-Or click the album and then click the **Delete** button found above the album title.
+To delete the album you are viewing, press `Del` or use **Options** > **Delete**.
 
-<img class="media-screen" src="../../src/manual/settings/user/actions/bt-del.png" width="400"/>
+:::warning
+Deleting an album also deletes its sub albums and all the files in them. This can't be undone.
+:::
 
 ## Move to album (M)
 
 * Select the media or albums.
-* Use the `M` command and submit.
+* Press `M`, or use **Actions** > **Move to album**, and submit.
 
-You can move to an existing album or create a new album. All media or albums will be moved to the album you choose.
+You can move to an existing album or create a new album. All the selected items are moved to the album you choose. Moving an album into another album makes it a sub album.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/move-album.png" width="500"/>
 
-You can also find this option in the actions menu on the right.
-
-<img class="media-screen" src="../../src/manual/settings/user/actions/bt-move.png" width="400"/>
-
 ## Upload to album (P)
 
-To add more content to the album:
-* Click the **Upload to album** button or use the `P` shortcut in the album where you want to add more media.
+* Open the album and press `P`, or use **Options** > **Upload to album**.
 
-<img class="media-screen" src="../../src/manual/settings/user/actions/upload-album.png" width="400"/>
+The uploader opens with the album already selected. If the website uses a dedicated upload page, **Upload to album** takes you to that page instead, and `P` isn't available.
 
-## Share album (S)
+## Share (S)
 
-* Go to the album you want to share
-* Use the `S` command and a box with the URL and social networks to share will open.
+* Open the media or album and press `S`, or use **Options** > **Share**.
+
+A box opens with the URL and the social networks to share it on.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/share-album.png" width="500"/>
 
-## Select all (.)
-
-* Click **All** or use the `.` key
-
-<img class="media-screen" src="../../src/manual/settings/user/actions/sel-album.png" width="800"/>
-
-* To clear the selection, click **Clear** (on the right) or use the `Z` key. Or simply use the `J` shortcut
-
 ## Sub album (J)
 
-* Click the **Sub-album** button found above the album title.
-
-<img class="media-screen" src="../../src/manual/settings/user/actions/sub-album.png" width="400"/>
-
-* Complete the information, privacy settings, and save the changes.
+* Open the album and press `J`, or use **Options** > **Sub album**.
+* Fill in the information and privacy, then save.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/create-subalbum.png" width="500"/>
 
-Find nested albums under the album description, in the **Sub albums** tab.
-
-Once the new sub-album is created, you can add more media (P) or move existing ones from another album (M).
+Sub albums are listed in the **Sub albums** tab of the parent album. Once created, you can upload to it (`P`) or move media into it from another album (`M`).
 
 <video class="media-screen" width="100%" controls autoplay>
 <source src="../../src/manual/settings/user/actions/sub-album.webm" type="video/webm">
@@ -170,48 +164,50 @@ Once the new sub-album is created, you can add more media (P) or move existing o
 
 ## Album cover (H)
 
-* To select a media item for the album cover, click on the item of your preference and scroll down to the information. You will find the cover option next to the download icon. Click or use the **H** shortcut to select as cover.
+* Open a media item that belongs to an album, then press `H` or use **Options** > **Set as cover**.
 
-<img class="media-screen" src="../../src/manual/settings/user/actions/cover.png" width="400"/>
+When the media is already the cover, the option reads **Cover**. Press `H` again to stop using it as the cover.
 
 ## Get embed codes (K)
 
-* Select one or more media items and use the `K` shortcut.
+* Select one or more media items and press `K`, or use **Actions** > **Get embed codes**.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/codes-imgs.png" width="500"/>
-
-You can also find this option in the actions menu on the right.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/code.png" width="400"/>
 
 ## Assign category (C)
 
-* Select one or more media items and use the `C` shortcut.
-Or use the actions menu on the right.
+* Select one or more media items and press `C`, or use **Actions** > **Assign category**.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/assing.png" width="500"/>
 
 ## Flag as safe (V)
 
-* Select one or more media items and use the `V` shortcut.
-Or use the actions menu on the right.
+* Select one or more media items and press `V`, or use **Actions** > **Flag as safe**.
 
 ## Flag as unsafe (F)
 
-* Select one or more media items and use the `F` shortcut.
-Or use the actions menu on the right.
+* Select one or more media items and press `F`, or use **Actions** > **Flag as unsafe**.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/flag.png" width="500"/>
 
+## Approve (O)
+
+Available to content managers in the moderation queue.
+
+* Select one or more media items and press `O`, or use **Actions** > **Approve**.
+
+Approved media becomes public.
+
 ## Like (L)
 
-A simple way to **Like** content is by clicking the heart icon of the media or album you are viewing.
+* Open the media or album and press `L`, or click the heart button next to **Options**.
 
-* Go to the media you like and use the `L` command
-* You can also find this option next to the **Share** button of the media
+Press `L` again to remove the like.
 
 <img class="media-screen" src="../../src/manual/settings/user/actions/like.png" width="400"/>
 
 :::tip
-[Media Information](../content/media.md)
+See [File](../content/file.md) for more about file pages.
 :::

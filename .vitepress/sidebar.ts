@@ -83,10 +83,14 @@ export const structure: Record<string, Record<string, string>> = {
   },
 }
 
-/** Nav dropdowns and the top-level sections each one holds, in order. */
+/**
+ * Nav dropdowns and the sections each one holds, in order. A section is a
+ * top-level folder (`user`) or a nested one (`user/settings`); a nested section
+ * takes its pages out of its parent's active match.
+ */
 export const navGroups: Record<string, string[]> = {
   Guide: ['user', 'features'],
-  Reference: ['integrations'],
+  Reference: ['integrations', 'user/settings'],
 }
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -147,15 +151,36 @@ export const sidebar: DefaultTheme.SidebarMulti = Object.fromEntries(
   ]),
 )
 
+const navPaths = Object.values(navGroups).flat()
+
+/** Label of a section path, from its parent's `structure` entry. */
+function labelOf(sectionPath: string): string {
+  const i = sectionPath.lastIndexOf('/')
+  const parent = i < 0 ? '' : sectionPath.slice(0, i)
+  const name = sectionPath.slice(i + 1)
+  return structure[parent]?.[`${name}/`] ?? name
+}
+
+/** Route pattern for a section path, minus nested sections listed elsewhere in the nav. */
+function matchOf(sectionPath: string): string {
+  const nested = navPaths
+    .filter((p) => p.startsWith(`${sectionPath}/`))
+    .map((p) => p.slice(sectionPath.length + 1) + '/')
+  return nested.length ? `${sectionPath}/(?!${nested.join('|')})` : `${sectionPath}/`
+}
+
 export const nav: DefaultTheme.NavItem[] = Object.entries(navGroups)
-  .map(([text, group]) => ({ text, group: group.filter((s) => sections.includes(s)) }))
+  .map(([text, group]) => ({
+    text,
+    group: group.filter((s) => fs.existsSync(path.join(root, s)) && sections.includes(s.split('/')[0])),
+  }))
   .filter(({ group }) => group.length > 0)
   .map(({ text, group }) => ({
     text,
-    activeMatch: `^/(${group.join('|')})/`,
+    activeMatch: `^/(${group.map(matchOf).join('|')})`,
     items: group.map((s) => ({
-      text: structure[''][`${s}/`] ?? s,
-      link: firstLink(sidebar[`/${s}/`] as DefaultTheme.SidebarItem[]) ?? `/${s}/`,
-      activeMatch: `^/${s}/`,
+      text: labelOf(s),
+      link: firstLink(items(s)) ?? `/${s}/`,
+      activeMatch: `^/${matchOf(s)}`,
     })),
   }))

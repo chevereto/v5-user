@@ -1,139 +1,204 @@
 # Album
 
-An album is a user-level content container that works like a folder. It groups media files under a named collection owned by a user, with support for nested sub-albums, privacy controls, and social interactions like sharing and likes.
+An album is a folder for media. It belongs to a user, has its own URL, and can hold sub albums. Each album has a privacy setting that also applies to the media inside it.
 
-Albums appear on the user's profile and have their own public URL. They can be browsed, shared, liked, and embedded, and their contents inherit the album's privacy settings.
+Albums are listed in the **Albums** tab of the user's profile. They can be shared, liked and embedded.
 
 ## Album page
 
-The album page displays the album's contents as a media listing, along with metadata and action buttons.
+The album page shows the album's media as a listing, with the album details on top.
 
-**Header metadata** includes:
+**Header** includes:
 
+* **Owner** — the owner's card. If the album has [call to action](#call-to-action) buttons, they show next to it
+* **Breadcrumbs** — the parent albums, shown when the album is a sub album
 * **Title** — the album name
-* **File count** — total number of files in the album
-* **Date** — when the album was created (shown as relative time)
-* **Views** — how many times the album has been viewed
-* **Description** — optional text description shown below the title
+* **Details** — the number of files, when the album was created, and how many views it has. A crossed-out eye icon shows when the album isn't public
+* **Tags** — the most used tags in the album. Click a tag to show only the media with that tag
+* **Description** — optional text shown below the tags
+
+On the right side of the header:
+
+* **Go up** — shown in sub albums, takes you to the parent album
+* **Like** — the heart button with the like count, if likes are enabled
+* **Options** (**⋮**) — the actions for the album. See [Actions](#actions)
+
+A view is counted once per visitor session.
+
+## Tabs
+
+| Tab         | Shows                                                                                                |
+| ----------- | ---------------------------------------------------------------------------------------------------- |
+| Media tabs  | The album's media, sorted by **Most recent**, **Oldest**, **Most viewed**, **Most liked** or **AZ** |
+| Embed codes | Codes for all the media in the album                                                                 |
+| Sub albums  | The albums inside this album, sorted A to Z                                                          |
+| Info        | The album data. Administrators only                                                                  |
+
+* **Most liked** shows only when likes are enabled
+* **Embed codes** shows only if the website shows embed codes to you. The administrator can show them to everyone, to signed-in users only, or to no one
 
 ## Privacy
 
-Each album has a privacy setting that controls who can view it and its contents. Privacy is set when creating or editing an album.
+The privacy setting controls who can see the album and its media. You set it when you create or edit an album.
 
-| Option | Description |
-| --- | --- |
-| Public | Visible to anyone |
-| Private (just me) | Visible only to the album owner |
-| Private (anyone with the link) | Visible to anyone who has the direct URL |
-| Private (password protected) | Requires a password to view |
+| Option                         | Who can see it                          |
+| ------------------------------ | --------------------------------------- |
+| Public                         | Anyone                                  |
+| Private (just me)              | Only you                                |
+| Private (anyone with the link) | Anyone who has the album URL            |
+| Private (password protected)   | Anyone who enters the password          |
+
+* Content managers can see albums of any privacy
+* Visitors who enter the right password can see the album until their session ends. After many wrong attempts they must solve a CAPTCHA, if the website uses one, and access is blocked for the rest of the day after too many failures
+* **Private (just me)** isn't available to guests
+* If the website forces a privacy for all content, the **Privacy** field isn't shown
 
 :::tip Private media
-Media placed inside a private album or sub-album becomes private. Individual media files cannot be made private on their own — privacy is controlled at the album level.
+Media is private when it is in a private album or sub album. Media on its own can't be private.
 :::
 
-## Sub-albums
+## Sub albums
 
-Albums support nesting. A sub-album is an album contained within another album. Sub-albums appear in the **Sub albums** tab on the album page, below the description.
+A sub album is an album inside another album. It has its own name, description and privacy, separate from the parent album.
 
-Sub-albums have their own name, description, and privacy settings independent of the parent album. They can be created from within the parent album using the **Create sub album** form or the `J` keyboard shortcut from the actions menu.
+* Sub albums are listed in the **Sub albums** tab of the parent album
+* When you open a sub album, breadcrumbs show the path of parent albums and **Go up** takes you one level up
+* Moving an album into another album makes it a sub album. An album can't be moved into itself or into one of its own sub albums
+* Sub albums always belong to the owner of the parent album
 
-## Sorting
+## Album cover
 
-The media listing inside an album can be sorted by:
+The cover is the image shown for the album in listings.
 
-* Most recent
-* Oldest
-* Most viewed
-* Most liked
-* A-Z
+If you don't pick one, the most recent file in the album is used. To pick a cover:
+
+* Open a media item in the album, then press `H` or use **Options** > **Set as cover**
+
+When the media is already the cover, the option reads **Cover**. Press `H` again to stop using it as the cover.
 
 ## Sharing
 
-Albums can be shared using the **Share** action (`S` shortcut from the actions menu). The share dialog provides a direct link to the album and options to share to social networks.
+* Open the album and press `S`, or use **Options** > **Share**
 
-Individual media items inside an album can also be shared separately via their own share dialog.
+A box opens with the album URL and the social networks to share it on. **Share** shows only if the website has sharing enabled.
+
+Media inside the album can be shared from its own page.
 
 ## Likes
 
-Users can like albums and the media within them. The like button is shown as a heart icon on each media item in the listing. Use the `L` shortcut on a selected item to like or unlike it.
+* Open the album and press `L`, or click the heart button next to **Options**
+
+Press `L` again to remove the like. Likes are available if the website has them enabled. Albums you like show in the **Liked** tab of your profile.
 
 ## Embed codes
 
-Media items inside an album support embed codes that can be copied and used to embed or link the content elsewhere. Use the `K` shortcut on selected media, or open the actions menu. Codes are available in the following formats:
+The **Embed codes** tab of the album gives codes for all the media in the album at once. Pick a format, then click **copy**.
 
-| Format | Options |
-| --- | --- |
-| Link | Viewer link, Direct link, Frame link, Thumbnail link, Medium link |
-| HTML | Embed, Full linked, Medium linked, Thumbnail linked |
-| Markdown | Full, Full linked, Medium linked, Thumbnail linked |
-| BBCode | Full, Full linked, Medium linked, Thumbnail linked |
+| Format   | Options                                                           |
+| -------- | ----------------------------------------------------------------- |
+| Link     | Viewer link, Direct link, Frame link, Thumbnail link, Medium link |
+| HTML     | Embed, Full linked, Medium linked, Thumbnail linked               |
+| Markdown | Full, Full linked, Medium linked, Thumbnail linked                |
+| BBCode   | Full, Full linked, Medium linked, Thumbnail linked                |
+
+For only some of the media, select them in the listing and press `K`, or use **Actions** > **Get embed codes**.
+
+## Call to action
+
+Content managers can add call to action buttons to an album, such as a **Buy now** link. The buttons show on the album page and on the media in the album.
+
+* Open the album and press `E`, or use **Options** > **Edit**
+* Check **Enable call to action buttons**
+* For each button, fill in the **Label**, the **Icon** (an emoji or a Font Awesome icon) and the **Href** (a URL such as `https://…`)
+* Use the **+** and trash buttons to add or remove buttons, and drag them to change their order
 
 ## Creating an album
 
 Requires [Sign in](../../user/account/login.md).
 
-* From any user section, click **Create new album** or use the `A` shortcut in the actions menu
-* Fill in the **Name** (required), optional **Description**, and choose a **Privacy** setting
-* Submit the form — you will be redirected to the newly created album
+* In your profile, click **Create album** or press `A`
+* Fill in the **Name** (up to 100 characters), an optional **Description**, and the **Privacy**
+* Submit the form. You are taken to the new album
 
-You can also create an album after uploading media:
+To create an album with existing content, select the items in a listing and press `A`, or use **Actions** > **Create album**. The selected items are moved into the new album.
 
-* After an upload completes, click the **Create new album** link in the post-upload area
-* Complete the form — all files just uploaded will be automatically moved into the new album
+You can also create an album right after uploading:
+
+* When the upload finishes, click **create new album**
+* Fill in the form. All the files you just uploaded are moved into the new album
+
+Guests can do this too if the website allows guest albums, but they can't edit the album later unless they sign in.
 
 ## Editing an album
 
-Requires [Sign in](../../user/account/login.md).
+Requires [Sign in](../../user/account/login.md). Available to the owner and to content managers.
 
-* Open the album, then click the **Edit** button above the title or use the `E` shortcut in the actions menu
-* The edit form allows changing the **Name**, **Description**, and **Privacy** setting (including adding or removing a password)
-* Submit to save changes
+* Open the album and press `E`, or use **Options** > **Edit**
+* Change the **Name**, **Description** or **Privacy**. With **Private (password protected)** you can set or change the password
+* Submit to save the changes
 
-## Creating a sub-album
+Switching to any other privacy removes the password.
 
-Requires [Sign in](../../user/account/login.md).
+## Creating a sub album
 
-* Open the parent album and click the **Sub-album** button above the title, or use the `J` shortcut
-* Fill in the **Name**, optional **Description**, and **Privacy** settings
-* Submit the form — the new sub-album will appear in the **Sub albums** tab
+Requires [Sign in](../../user/account/login.md). Available to the owner and to content managers.
 
-## Deleting an album
+* Open the parent album and press `J`, or use **Options** > **Sub album**
+* Fill in the **Name**, an optional **Description**, and the **Privacy**
+* Submit the form. You are taken to the new sub album
 
-Requires [Sign in](../../user/account/login.md).
+## Uploading to an album
 
-* Go to your albums, select one or more albums, and use the `Del` shortcut
-* Confirm the deletion when prompted
+Requires [Sign in](../../user/account/login.md). Available to the owner.
 
-Alternatively, open an album and click the **Delete** button above the title.
+* Open the album and press `P`, or use **Options** > **Upload to album**
 
-## Album cover
-
-Any media item inside an album can be set as the album's cover image.
-
-* Open the album and click the item you want to use as the cover
-* Scroll down to the media information and click the cover option, or use the `H` shortcut
+The uploader opens with the album already selected. If the website uses a dedicated upload page, **Upload to album** takes you to that page instead, and `P` isn't available.
 
 ## Moving content into an album
 
-Media files and sub-albums can be moved into an album using the **Move to album** action (`M` shortcut). Select one or more items, use `M`, choose the target album, and confirm.
+* Select the media or albums in a listing
+* Press `M`, or use **Actions** > **Move to album**
+* Pick an existing album or create a new one, then submit
 
-## Actions reference
+Moving an album into another album makes it a sub album.
 
-The following keyboard shortcuts are available in album listings (requires [Sign in](../../user/account/login.md)):
+## Deleting an album
 
-| Action | Key |
-| --- | --- |
-| Create album | `A` |
-| Create sub-album | `J` |
-| Edit | `E` |
-| Move to album | `M` |
-| Get embed codes | `K` |
-| Share | `S` |
-| Like | `L` |
-| Flag as safe | `V` |
-| Flag as unsafe | `F` |
-| Delete | `Del` |
-| Select all | `.` |
-| Clear selection | `Z` |
+Requires [Sign in](../../user/account/login.md). Available to content managers, and to the owner if the website allows users to delete their content.
 
-See [Actions](../listings/actions.md) for full details on the listing actions menu.
+* Open the album and press `Del`, or use **Options** > **Delete**, and confirm
+
+To delete several albums, select them in your albums listing, press `Del` (or `Backspace`) or use **Actions** > **Delete**, and confirm.
+
+:::warning
+Deleting an album also deletes its sub albums and all the files in them. This can't be undone.
+:::
+
+## Actions
+
+These shortcuts work on the album page:
+
+| Action          | Key   | Available to                                       |
+| --------------- | ----- | -------------------------------------------------- |
+| Edit            | `E`   | Owner and content managers                         |
+| Sub album       | `J`   | Owner and content managers                         |
+| Upload to album | `P`   | Owner                                              |
+| Share           | `S`   | Anyone, if sharing is enabled                      |
+| Like            | `L`   | Signed-in users, if likes are enabled              |
+| Delete          | `Del` | Owner and content managers, if deleting is allowed |
+
+These shortcuts work on the items selected in the album listing:
+
+| Action          | Key                 |
+| --------------- | ------------------- |
+| Select all      | `.`                 |
+| Clear selection | `Z`                 |
+| Create album    | `A`                 |
+| Move to album   | `M`                 |
+| Get embed codes | `K`                 |
+| Flag as safe    | `V`                 |
+| Flag as unsafe  | `F`                 |
+| Delete          | `Del` / `Backspace` |
+
+See [Actions](../listings/actions.md) for the full list of actions and shortcuts.
