@@ -213,5 +213,5 @@ A simple way to **Like** content is by clicking the heart icon of the media or a
 <img class="media-screen" src="../../src/manual/settings/user/actions/like.png" width="400"/>
 
 :::tip
-[Media Information](../explorer/explore.md)
+[Media Information](../content/media.md)
 :::
