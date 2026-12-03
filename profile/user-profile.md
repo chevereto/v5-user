@@ -2,9 +2,7 @@
 
 The user profile is the public page of a user. It shows the user's identity (avatar, name, bio and links) together with the content they have shared: files, albums, likes and social connections.
 
-<video class="media-screen" width="100%" controls autoplay>
-<source src="../src/manual/settings/user/content/social.webm" type="video/webm">
-</video>
+<ScreenVideo src="../src/manual/settings/user/content/social.webm" />
 
 ## Access my profile
 

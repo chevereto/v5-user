@@ -3,6 +3,7 @@ import { withBase } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import './custom.css'
+import ScreenVideo from './ScreenVideo.vue'
 
 const heroChecks = [
   { label: 'Upload media', link: '/features/upload/local' },
@@ -30,6 +31,9 @@ const checkIcon = () =>
 
 export default {
   extends: DefaultTheme,
+  enhanceApp({ app }) {
+    app.component('ScreenVideo', ScreenVideo)
+  },
   Layout: () =>
     h(DefaultTheme.Layout, null, {
       'home-hero-actions-after': () =>

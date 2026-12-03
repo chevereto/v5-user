@@ -6,9 +6,7 @@ You can upload files from other websites by adding their URLs. The website fetch
 Only administrators can upload from URLs, and only if it's enabled at [Enable uploads (URL)](https://v5-admin.chevereto.com/settings/file-uploads.html#enable-uploads-url). Other users won't see this option.
 :::
 
-<video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/manual/upload/addurl.webm" type="video/webm">
-</video>
+<ScreenVideo src="../../src/manual/upload/addurl.webm" />
 
 ## Add file URLs
 

@@ -2,9 +2,7 @@
 
 The viewer opens media full-screen on top of a listing, so you can browse without leaving the page. When you close it, you return to the same place in the listing.
 
-<video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/manual/explorer/explorer/explore.webm" type="video/webm">
-</video>
+<ScreenVideo src="../../src/manual/explorer/explorer/explore.webm" />
 
 :::tip Availability
 The viewer is available when the website administrator has enabled the **Listing viewer** setting. When it is disabled, clicking a media thumbnail opens the media page instead.

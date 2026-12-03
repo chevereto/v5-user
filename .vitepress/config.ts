@@ -76,6 +76,23 @@ export default defineConfig({
   // README.md files act as folder index pages (root README.md is the home page).
   rewrites: (id) => id.replace(/(^|\/)README\.md$/, '$1index.md'),
 
+  // Resolve relative paths in <ScreenVideo src> like Vue does for <video src> (Vue's defaults are
+  // repeated because setting tags replaces them).
+  vue: {
+    template: {
+      transformAssetUrls: {
+        tags: {
+          video: ['src', 'poster'],
+          source: ['src'],
+          img: ['src'],
+          image: ['xlink:href', 'href'],
+          use: ['xlink:href', 'href'],
+          ScreenVideo: ['src'],
+        },
+      },
+    },
+  },
+
   // Keep links like `./docker/README.md` working after the rewrite above.
   markdown: {
     // Shiki names for languages used in the content

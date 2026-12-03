@@ -1,8 +1,6 @@
 # Upload local
 
-<video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/manual/upload/upload.webm" type="video/webm">
-</video>
+<ScreenVideo src="../../src/manual/upload/upload.webm" />
 
 ## Add files
 

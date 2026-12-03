@@ -158,9 +158,7 @@ A box opens with the URL and the social networks to share it on.
 
 Sub albums are listed in the **Sub albums** tab of the parent album. Once created, you can upload to it (`P`) or move media into it from another album (`M`).
 
-<video class="media-screen" width="100%" controls autoplay>
-<source src="../../src/manual/settings/user/actions/sub-album.webm" type="video/webm">
-</video>
+<ScreenVideo src="../../src/manual/settings/user/actions/sub-album.webm" />
 
 ## Album cover (H)
 
