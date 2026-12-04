@@ -1,7 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { defineConfig } from 'vitepress'
-import { nav, sidebar } from './sidebar'
+import menu from './menu'
+import { buildNavigation } from './navigation'
 import { OG_HEIGHT, OG_WIDTH, ogImagePath, writeOgImages, type OgPage } from './og'
 import { GA_ID, GH_REPO, SITE_DESCRIPTION, SITE_TITLE, SITE_URL, TWITTER_SITE } from './site'
 
@@ -26,6 +27,8 @@ const legacyRedirects: Record<string, string> = {
   '/user/settings/profile': '/settings/profile',
   '/user/settings/security': '/settings/security',
 }
+
+const { nav, sidebar } = buildNavigation(menu)
 
 export default defineConfig({
   title: SITE_TITLE,
@@ -155,33 +158,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/logo.svg',
 
-    nav: [
-      ...nav,
-      {
-        text: 'Resources',
-        items: [
-          {
-            text: 'Manuals',
-            items: [
-              { text: 'Docs', link: 'https://v5-docs.chevereto.com/' },
-              { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
-            ],
-          },
-          {
-            text: 'Chevereto',
-            items: [
-              { text: 'Website', link: 'https://chevereto.com' },
-              { text: 'Community', link: 'https://chevereto.com/community/' },
-              { text: 'Discord', link: 'https://chevereto.com/go/discord' },
-            ],
-          },
-        ],
-      },
-      {
-        text: 'V5',
-        items: [{ text: 'V4 user manual', link: 'https://v4-user.chevereto.com/' }],
-      },
-    ],
+    nav,
 
     sidebar,
 
