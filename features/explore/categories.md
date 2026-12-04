@@ -61,7 +61,7 @@ See [File](../content/file.md#editing) for details on the edit form.
 
 ### In bulk
 
-Select one or more media in a listing and use the **Assign category** action (`C` key).
+Select one or more media in a listing and use the **Assign category** action (<kbd>C</kbd> key).
 
 See [Actions](../listings/actions.md#assign-category-c) for details.
 
@@ -87,4 +87,4 @@ The system administrator creates and manages categories from the dashboard. Each
 
 The URL key accepts only letters (`a-z`, `A-Z`), numbers, hyphens (`-`), and underscores (`_`). It's case-sensitive: `/category/Art` and `/category/art` are different addresses.
 
-Administrators can also edit or delete a category with the **Edit** (`E`) and **Delete** (`Del`) buttons on its category page.
+Administrators can also edit or delete a category with the **Edit** (<kbd>E</kbd>) and **Delete** (<kbd>Del</kbd>) buttons on its category page.

@@ -124,7 +124,7 @@ A tag is created the first time it's used. Using an existing name reuses that ta
 
 ## Managing tags
 
-Content managers can edit or delete a tag with the **Edit** (`E`) and **Delete** (`Del`) buttons on its tag page. These buttons are shown only when browsing a single tag.
+Content managers can edit or delete a tag with the **Edit** (<kbd>E</kbd>) and **Delete** (<kbd>Del</kbd>) buttons on its tag page. These buttons are shown only when browsing a single tag.
 
 | Field       | Description                                          |
 | ----------- | ---------------------------------------------------- |

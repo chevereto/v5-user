@@ -67,7 +67,7 @@ If a background already exists, click on the **Change background** button (camer
 
 ## Create album
 
-From your profile, click on **Create album** (requires [Sign in](../account/login.md)) or press `A`. See [Create album](../features/listings/actions.md#create-album-a).
+From your profile, click on **Create album** (requires [Sign in](../account/login.md)) or press <kbd>A</kbd>. See [Create album](../features/listings/actions.md#create-album-a).
 
 ## User search
 

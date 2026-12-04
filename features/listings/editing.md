@@ -8,23 +8,23 @@ You can edit content directly from a listing, without opening each item. Select 
 
 ## Where you can edit
 
-| Listing                                                    | Who can edit                                  |
-| ---------------------------------------------------------- | --------------------------------------------- |
-| Your files, your albums, files in your albums, sub albums  | You and content managers                      |
-| Your liked                                                 | You (embed codes only) and content managers   |
-| Explore, search, categories, tags and other users' content | Content managers                              |
+| Listing                                                    | Who can edit                                |
+| ---------------------------------------------------------- | ------------------------------------------- |
+| Your files, your albums, files in your albums, sub albums  | You and content managers                    |
+| Your liked                                                 | You (embed codes only) and content managers |
+| Explore, search, categories, tags and other users' content | Content managers                            |
 
 When a listing can be edited, **All** and **Actions** are shown at the top of it.
 
 ## Selecting items
 
-| To                         | Do                                                                    |
-| -------------------------- | --------------------------------------------------------------------- |
-| Select or unselect an item | Click its checkbox, or `Ctrl` + click it (`⌘` + click on macOS)       |
-| Select or unselect an item | Right-click it, or long press it on touch devices                     |
-| Select several items       | Drag a box around them with the mouse                                 |
-| Select all items           | Click **All** or press `.`                                            |
-| Clear the selection        | Click **Clear**, **Actions** > **Clear selection**, or press `Z`      |
+| To                         | Do                                                                                |
+| -------------------------- | --------------------------------------------------------------------------------- |
+| Select or unselect an item | Click its checkbox, or <kbd>Ctrl</kbd> + click it (<kbd>⌘</kbd> + click on macOS) |
+| Select or unselect an item | Right-click it, or long press it on touch devices                                 |
+| Select several items       | Drag a box around them with the mouse                                             |
+| Select all items           | Click **All** or press <kbd>.</kbd>                                               |
+| Clear the selection        | Click **Clear**, **Actions** > **Clear selection**, or press <kbd>Z</kbd>         |
 
 * The **Actions** button shows how many items are selected
 * When all items are selected, **All** changes to **Clear**
@@ -35,16 +35,16 @@ When a listing can be edited, **All** and **Actions** are shown at the top of it
 
 Select items, then click **Actions** to apply an action to all of them. You can also press the action's key while items are selected.
 
-| Action          | Key   | Available in                                                    |
-| --------------- | ----- | --------------------------------------------------------------- |
-| Get embed codes | `K`   | Media listings                                                  |
-| Create album    | `A`   | Your profile and your albums                                    |
-| Move to album   | `M`   | Your profile and your albums                                    |
-| Assign category | `C`   | Media listings, when the website has categories                 |
-| Flag as safe    | `V`   | Media listings, when the selection includes unsafe media        |
-| Flag as unsafe  | `F`   | Media listings, when the selection includes safe media          |
-| Approve         | `O`   | Moderation queue (content managers)                             |
-| Delete          | `Del` | Where deleting is allowed                                       |
+| Action          | Key            | Available in                                             |
+| --------------- | -------------- | -------------------------------------------------------- |
+| Get embed codes | <kbd>K</kbd>   | Media listings                                           |
+| Create album    | <kbd>A</kbd>   | Your profile and your albums                             |
+| Move to album   | <kbd>M</kbd>   | Your profile and your albums                             |
+| Assign category | <kbd>C</kbd>   | Media listings, when the website has categories          |
+| Flag as safe    | <kbd>V</kbd>   | Media listings, when the selection includes unsafe media |
+| Flag as unsafe  | <kbd>F</kbd>   | Media listings, when the selection includes safe media   |
+| Approve         | <kbd>O</kbd>   | Moderation queue (content managers)                      |
+| Delete          | <kbd>Del</kbd> | Where deleting is allowed                                |
 
 * **Create album** creates a new album and moves the selected items into it
 * **Flag as safe**, **Flag as unsafe**, **Approve** and **Delete** ask for confirmation
@@ -73,11 +73,11 @@ Shown in your files and in your albums.
 
 Shown in your albums and in sub albums.
 
-| Option        | What it does                                              |
-| ------------- | --------------------------------------------------------- |
-| Edit          | Change the name, description, privacy and password        |
-| Move to album | Move the album into another album, making it a sub album  |
-| Delete        | Delete the album, after confirmation                      |
+| Option        | What it does                                             |
+| ------------- | -------------------------------------------------------- |
+| Edit          | Change the name, description, privacy and password       |
+| Move to album | Move the album into another album, making it a sub album |
+| Delete        | Delete the album, after confirmation                     |
 
 :::warning
 Deleting an album also deletes its sub albums and all the files in them. This can't be undone.

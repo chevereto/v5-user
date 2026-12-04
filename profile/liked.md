@@ -34,7 +34,7 @@ To like a media item or an album:
 
 * Click the **heart icon** on its thumbnail in any listing
 * Or open the media or album and click the **Like** button (the heart with the like count)
-* Or press `L` while viewing a media item or album, including in the [viewer](../features/listings/viewer.md)
+* Or press <kbd>L</kbd> while viewing a media item or album, including in the [viewer](../features/listings/viewer.md)
 
 The content is added to your **Liked** section and its like count increases. The owner of the content may get a [notification](notifications.md).
 
@@ -44,7 +44,7 @@ You can't like content that is private (password protected, anyone with the link
 
 ## Unlike content
 
-To remove a like, click the **heart icon** (or press `L`) again on any content you have liked. The content is removed from your **Liked** section and its like count decreases.
+To remove a like, click the **heart icon** (or press <kbd>L</kbd>) again on any content you have liked. The content is removed from your **Liked** section and its like count decreases.
 
 ## What other users see
 

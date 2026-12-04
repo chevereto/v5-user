@@ -36,13 +36,13 @@ On the right side of the header:
 
 ## Tabs
 
-| Tab         | Shows                                                                         |
-| ----------- | ----------------------------------------------------------------------------- |
-| About       | The media description, or "No description provided." if it doesn't have one   |
-| Comments    | The comments for the media                                                    |
-| Embed codes | Codes to embed or link the media elsewhere                                    |
-| EXIF data   | The camera data stored in the file, such as the camera model and exposure     |
-| Info        | The media data. Administrators only                                           |
+| Tab         | Shows                                                                       |
+| ----------- | --------------------------------------------------------------------------- |
+| About       | The media description, or "No description provided." if it doesn't have one |
+| Comments    | The comments for the media                                                  |
+| Embed codes | Codes to embed or link the media elsewhere                                  |
+| EXIF data   | The camera data stored in the file, such as the camera model and exposure   |
+| Info        | The media data. Administrators only                                         |
 
 * **Comments** shows only if the website has comments enabled
 * **Embed codes** shows only if the website shows embed codes to you. The administrator can show them to everyone, to signed-in users only, or to no one
@@ -74,7 +74,7 @@ The **Embed codes** tab gives ready-to-copy codes for the media. Click **copy** 
 When the media is in an [album](album.md), thumbnails of the nearby media in that album show between the viewer and the details.
 
 * Click a thumbnail to open that media
-* Use the arrows, or press `←` and `→`, to go to the previous or next media
+* Use the arrows, or press <kbd>←</kbd> and <kbd>→</kbd>, to go to the previous or next media
 * Click the last icon to open the album
 
 <img class="media-screen" alt="Album thumbnails" src="../../src/manual/explorer/explorer/imgs-album.png" width="500"/>
@@ -83,7 +83,7 @@ When the media is in an [album](album.md), thumbnails of the nearby media in tha
 
 Requires [Sign in](../../account/login.md). Available to the owner and to content managers.
 
-* Press `E`, or use **Options** > **Edit**
+* Press <kbd>E</kbd>, or use **Options** > **Edit**
 * Change any of these fields:
   * **Title** — optional display name
   * **Tags** — optional, separated by commas. Suggestions show as you type
@@ -99,21 +99,21 @@ Requires [Sign in](../../account/login.md). Available to the owner and to conten
 
 Requires [Sign in](../../account/login.md). Available to the owner and to content managers, when the media is in an album.
 
-* Press `H`, or use **Options** > **Set as cover**
+* Press <kbd>H</kbd>, or use **Options** > **Set as cover**
 
-When the media is already the cover, the option reads **Cover**. Press `H` again to stop using it as the cover. See [Album cover](album.md#album-cover).
+When the media is already the cover, the option reads **Cover**. Press <kbd>H</kbd> again to stop using it as the cover. See [Album cover](album.md#album-cover).
 
 ## Sharing
 
-* Press `S`, or use **Options** > **Share**
+* Press <kbd>S</kbd>, or use **Options** > **Share**
 
 A box opens with the media URL and the social networks to share it on. **Share** shows only if the website has sharing enabled.
 
 ## Likes
 
-* Press `L`, or click the heart button next to **Options**
+* Press <kbd>L</kbd>, or click the heart button next to **Options**
 
-Press `L` again to remove the like. Likes are available if the website has them enabled. If you aren't signed in, you are taken to the sign in page. Media you like shows in the **Liked** tab of your profile.
+Press <kbd>L</kbd> again to remove the like. Likes are available if the website has them enabled. If you aren't signed in, you are taken to the sign in page. Media you like shows in the **Liked** tab of your profile.
 
 ## Downloading
 
@@ -125,7 +125,7 @@ This downloads the original file. **Download** shows only if the website has dow
 
 Requires [Sign in](../../account/login.md). Available to content managers, and to the owner if the website allows users to delete their content.
 
-* Press `Del`, or use **Options** > **Delete**, and confirm
+* Press <kbd>Del</kbd>, or use **Options** > **Delete**, and confirm
 
 You can also delete the media by opening the **Delete link** you got when you uploaded it. This works without signing in.
 
@@ -148,14 +148,14 @@ Content managers can see all media.
 
 These shortcuts work on the file page:
 
-| Action             | Key       | Available to                                       |
-| ------------------ | --------- | -------------------------------------------------- |
-| Edit               | `E`       | Owner and content managers                         |
-| Set as cover       | `H`       | Owner and content managers, in an album            |
-| Share              | `S`       | Anyone, if sharing is enabled                      |
-| Like               | `L`       | Signed-in users, if likes are enabled              |
-| Delete             | `Del`     | Owner and content managers, if deleting is allowed |
-| Previous / next    | `←` / `→` | Anyone, in an album                                |
+| Action          | Key                         | Available to                                       |
+| --------------- | --------------------------- | -------------------------------------------------- |
+| Edit            | <kbd>E</kbd>                | Owner and content managers                         |
+| Set as cover    | <kbd>H</kbd>                | Owner and content managers, in an album            |
+| Share           | <kbd>S</kbd>                | Anyone, if sharing is enabled                      |
+| Like            | <kbd>L</kbd>                | Signed-in users, if likes are enabled              |
+| Delete          | <kbd>Del</kbd>              | Owner and content managers, if deleting is allowed |
+| Previous / next | <kbd>←</kbd> / <kbd>→</kbd> | Anyone, in an album                                |
 
 Content managers also have **Options** > **Approve** for media waiting for approval. Approving the media makes it public.
 

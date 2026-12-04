@@ -52,7 +52,7 @@ If your [profile is private](../settings/profile.md), only you and the website s
 
 From your profile:
 
-* Click on **Create album** (requires [Sign in](../account/login.md)), or press `A` from the actions menu
+* Click on **Create album** (requires [Sign in](../account/login.md)), or press <kbd>A</kbd> from the actions menu
 * Enter a **Name** (required, up to 100 characters)
 * Optionally, enter a **Description**
 * Choose a **Privacy** option. If you choose **Private (password protected)**, enter a **Password**
