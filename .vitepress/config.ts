@@ -1,29 +1,30 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { nav, sidebar } from './sidebar'
 import { OG_HEIGHT, OG_WIDTH, ogImagePath, writeOgImages, type OgPage } from './og'
-import { SITE_TITLE, SITE_URL } from './site'
-
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-
-const SITE_DESCRIPTION = 'Chevereto V5 User Manual'
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from './site'
 
 // Pages seen by transformHead during the build; their social cards are rendered in buildEnd.
 const ogPages = new Map<string, OgPage>()
 
-// Pages that were renamed: `'/old/path': '/new/path'`.
+// Pages that were renamed (`user/{account,profile,settings}/` moved to the root).
 const legacyRedirects: Record<string, string> = {
-  // `user/{account,profile,settings}/` moved to the root.
-  ...Object.fromEntries(
-    ['account', 'profile', 'settings'].flatMap((folder) =>
-      fs
-        .readdirSync(path.join(root, folder))
-        .filter((file) => file.endsWith('.md'))
-        .map((file) => [`/user/${folder}/${file.slice(0, -3)}`, `/${folder}/${file.slice(0, -3)}`]),
-    ),
-  ),
+  '/user/account/login': '/account/login',
+  '/user/account/password-forgot': '/account/password-forgot',
+  '/user/account/signup': '/account/signup',
+  '/user/profile/albums': '/profile/albums',
+  '/user/profile/color-palette': '/profile/color-palette',
+  '/user/profile/followers': '/profile/followers',
+  '/user/profile/following': '/profile/following',
+  '/user/profile/liked': '/profile/liked',
+  '/user/profile/notifications': '/profile/notifications',
+  '/user/profile/user-profile': '/profile/user-profile',
+  '/user/settings/account': '/settings/account',
+  '/user/settings/api': '/settings/api',
+  '/user/settings/password': '/settings/password',
+  '/user/settings/profile': '/settings/profile',
+  '/user/settings/security': '/settings/security',
 }
 
 export default defineConfig({
@@ -133,10 +134,12 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#006edb' }],
     ['meta', { name: 'msapplication-TileColor', content: '#000000' }],
     // GitHub Pages can't issue server redirects: rewrite legacy `*.html` URLs and renamed pages before the app boots.
+    // A renamed page is served as 404.html, whose markup can't hydrate the target page (VitePress loads the
+    // content-less lean chunk on first load), so it needs a full navigation; a `.html` strip keeps the same page.
     [
       'script',
       {},
-      `(function(){var m=${JSON.stringify(legacyRedirects)},p=location.pathname,c=p.replace(/\\/index\\.html$/,'/').replace(/\\.html$/,'');c=m[c.replace(/\\/$/,'')]||c;if(c!==p)history.replaceState(null,'',c+location.search+location.hash)})()`,
+      `(function(){var m=${JSON.stringify(legacyRedirects)},p=location.pathname,s=location.search+location.hash,c=p.replace(/\\/index\\.html$/,'/').replace(/\\.html$/,''),r=m[c.replace(/\\/$/,'')];if(r)location.replace(r+s);else if(c!==p)history.replaceState(null,'',c+s)})()`,
     ],
     ['script', { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-WE9NDBWFCV' }],
     [
