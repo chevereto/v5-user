@@ -32,7 +32,7 @@ Each category page displays:
   * **Most viewed** — media with the most views first
   * **Most liked** — media with the most likes first (shown only when likes are enabled)
   * **AZ** — alphabetical order by title
-* A **Slideshow** button to play the listed media in the [Viewer](../listings/viewer.md)
+* A **Slideshow** button that plays the listed media as an automatic presentation. Unlike the [Viewer](../listings/viewer.md), it advances on its own and has no editing controls or actions
 
 Content managers also get the **All / Actions** bulk action menu. See [Actions](../listings/actions.md).
 
