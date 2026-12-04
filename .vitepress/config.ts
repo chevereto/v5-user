@@ -155,18 +155,12 @@ export default defineConfig({
     nav: [
       ...nav,
       {
-        text: 'Manuals',
-        items: [
-          { text: 'Docs', link: 'https://v5-docs.chevereto.com/' },
-          { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
-        ],
-      },
-      {
         text: 'Resources',
         items: [
           {
             text: 'Manuals',
             items: [
+              { text: 'Docs', link: 'https://v5-docs.chevereto.com/' },
               { text: 'Admin manual', link: 'https://v5-admin.chevereto.com/' },
             ],
           },
