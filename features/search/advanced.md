@@ -4,7 +4,7 @@ Advanced search narrows [search](basic.md) results by combining words, exact phr
 
 ## Open the advanced search
 
-* In the top bar click the **Search** icon (magnifying glass)
+* In the top bar click the **Search** icon (magnifying glass), or press <kbd>/</kbd>
 * Click the **Advanced search** icon (sliders) at the end of the search bar
 
 <img class="media-screen" src="../../src/manual/explorer/search/search-avz.png" alt="Advanced search dialog" width="500"/>

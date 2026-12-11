@@ -8,7 +8,7 @@ Search may require [Sign in](../../account/login.md) or may be completely disabl
 
 ## Search the website
 
-* In the top bar click the **Search** icon (magnifying glass)
+* In the top bar click the **Search** icon (magnifying glass), or press <kbd>/</kbd>
 
 <img class="media-screen" src="../../src/manual/explorer/search/search.png" alt="Search icon in the top bar" width="400"/>
 
@@ -16,9 +16,9 @@ Search may require [Sign in](../../account/login.md) or may be completely disabl
 
 <img class="media-screen" src="../../src/manual/explorer/search/search-av.png" alt="Search bar" width="400"/>
 
-* Press **Enter** to submit the search
+* Press <kbd>Enter</kbd> to submit the search
 
-To close the search bar, clear the keyword and click the **close** (✕) icon. Pressing **Esc** clears the keyword.
+To close the search bar, clear the keyword and click the **close** (✕) icon. Pressing <kbd>Esc</kbd> clears the keyword.
 
 ::: tip
 The top bar search isn't available on phone-sized screens.
@@ -52,6 +52,6 @@ Each user profile has its own search box that finds only that user's files and a
 
 * Go to the user profile
 * Type the **keyword** in the search box next to the profile counters
-* Press **Enter** to submit the search
+* Press <kbd>Enter</kbd> to submit the search
 
 The results are listed in the profile, with tabs for **Images** (all the user's media) and **Albums**.
