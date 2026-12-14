@@ -28,11 +28,11 @@ The top bar search isn't available on phone-sized screens.
 
 The results page shows tabs to switch between content types:
 
-| Tab    | Searches in                                                    |
-| ------ | -------------------------------------------------------------- |
-| Files  | Name, title, description, and original filename of the media   |
-| Albums | Name and description of the album                              |
-| Users  | Name and username, shown only when users are enabled           |
+| Tab    | Searches in                                                  |
+| ------ | ------------------------------------------------------------ |
+| Files  | Name, title, description, and original filename of the media |
+| Albums | Name and description of the album                            |
+| Users  | Name and username, shown only when users are enabled         |
 
 Results include only the content you are allowed to see. Content managers also get the **All / Actions** bulk action menu. See [Actions](../listings/actions.md).
 
